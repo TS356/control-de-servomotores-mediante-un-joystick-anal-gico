@@ -28,4 +28,4 @@ Nota técnica: Puedes cambiar los pines de señal en las variables servoPin y pi
 
 [ ] Añadir filtros de suavizado para las lecturas analógicas del joystick.
 
-![Diagrama del Circuito](Img/diagrama.png)
+![Diagrama del Circuito](Img/Diagrama.png)
