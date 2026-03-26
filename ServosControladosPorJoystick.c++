@@ -13,8 +13,8 @@ Servo servoY;
 
 //joystick
 
-float valX;
-float valY;
+int valX;
+int valY;
 int pinX = A0;
 int pinY = A1;
 int dt = 50;
